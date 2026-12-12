@@ -8,5 +8,13 @@
   },
   "homepage": "https://data.quocancapital.com",
   "license": "Proprietary",
-  "keywords": ["value investing", "equity research", "fundamentals", "13F", "intrinsic value", "Quoc An Capital"]
+  "keywords": [
+    "value investing",
+    "equity research",
+    "fundamentals",
+    "13F",
+    "intrinsic value",
+    "Quoc An Capital"
+  ],
+  "icon": ".claude-plugin/icon.png"
 }
