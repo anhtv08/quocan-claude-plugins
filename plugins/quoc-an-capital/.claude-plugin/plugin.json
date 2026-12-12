@@ -1,0 +1,12 @@
+{
+  "name": "quoc-an-capital",
+  "version": "1.0.0",
+  "description": "Quoc An Capital's value-investing research skills (Buffett / Munger / Li Lu / Nomad lens), powered by trusted fundamentals, filings, transcripts, insider and 13F data from the Quoc An Capital MCP connector.",
+  "author": {
+    "name": "Quoc An Capital",
+    "url": "https://data.quocancapital.com"
+  },
+  "homepage": "https://data.quocancapital.com",
+  "license": "Proprietary",
+  "keywords": ["value investing", "equity research", "fundamentals", "13F", "intrinsic value", "Quoc An Capital"]
+}

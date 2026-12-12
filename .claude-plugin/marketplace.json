@@ -1,0 +1,16 @@
+{
+  "name": "quoc-an-capital",
+  "owner": {
+    "name": "Quoc An Capital",
+    "url": "https://data.quocancapital.com"
+  },
+  "description": "Claude plugins from Quoc An Capital for value-investing research, powered by the Quoc An Capital data connector.",
+  "plugins": [
+    {
+      "name": "quoc-an-capital",
+      "source": "./plugins/quoc-an-capital",
+      "description": "Quoc An Capital's value-investing research skills (Buffett / Munger / Li Lu / Nomad lens), powered by trusted fundamentals, filings, transcripts, insider and 13F data from the Quoc An Capital MCP connector.",
+      "version": "1.0.0"
+    }
+  ]
+}

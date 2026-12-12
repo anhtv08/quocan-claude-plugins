@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "quoc-an-capital": {
+      "type": "http",
+      "url": "https://data.quocancapital.com/connector/mcp"
+    }
+  }
+}
